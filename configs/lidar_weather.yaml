@@ -1,0 +1,38 @@
+# LiDAR weather settings used in the paper (identical to laws.lidar_weather.DEFAULT_CONFIGS).
+# Pass a modified copy with --config to override individual values.
+
+rain:
+  beta_m_inv: 0.0012            # extinction coefficient [1/m]
+  scatter_rate_m_inv: 0.0006    # rate of early returns from the medium [1/m]
+  receiver_threshold: 3.0       # detection threshold [intensity, 0-255]
+  dropout_softness: 3.0
+  backscatter_gain: 34.0
+  range_noise_std_m: 0.035
+  intensity_noise_std: 1.5
+  wind_xyz_m_per_frame: [0.10, 0.05, 0.0]
+  field_contrast: 0.45
+  field_scale_m: 18.0
+
+snow:
+  beta_m_inv: 0.015
+  scatter_rate_m_inv: 0.010
+  receiver_threshold: 20.0
+  dropout_softness: 3.5
+  backscatter_gain: 48.0
+  range_noise_std_m: 0.055
+  intensity_noise_std: 2.0
+  wind_xyz_m_per_frame: [0.04, -0.02, 0.0]
+  field_contrast: 0.45
+  field_scale_m: 18.0
+
+fog:
+  beta_m_inv: 0.020
+  scatter_rate_m_inv: 0.018
+  receiver_threshold: 30.0
+  dropout_softness: 4.0
+  backscatter_gain: 25.0
+  range_noise_std_m: 0.020
+  intensity_noise_std: 1.0
+  wind_xyz_m_per_frame: [0.02, 0.01, 0.0]
+  field_contrast: 0.30
+  field_scale_m: 28.0

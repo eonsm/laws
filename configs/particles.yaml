@@ -1,0 +1,45 @@
+# Particle settings used for the Waymo renders in the paper.
+# num_particles and fall_speed (scene units per frame) are passed to
+# ParticleWeather; every other key is read from the block itself.
+
+rain:
+  num_particles: 240000
+  fall_speed: 0.36
+  wind_speed: [0.16, 0.0, 0.0]
+  wind_motion_scale: 1.8
+  wind_tilt_gain: 2.8
+  wind_opacity_gain: 0.35
+  wind_streak_stretch: 0.55
+  near_clip_dist: 1.0
+  far_fade_dist: 48.0
+  phase_g: 0.2
+  light_color: [0.55, 0.58, 0.62]
+
+snow:
+  num_particles: 120000
+  fall_speed: 0.018
+  snow_turbulence: 0.006
+  snow_damping: 0.95
+  snow_init_velocity: 0.02
+  snow_wind_flutter_amp: 0.034
+  snow_wind_flutter_amp_std: 0.018
+  snow_wind_flutter_freq: 0.30
+  snow_wind_flutter_freq_std: 0.10
+  snow_wind_gust_strength: 0.020
+  snow_path_wobble: 0.68
+  snow_time_step: 1.0
+  wind_speed: [0.05, 0.0, 0.012]
+  wind_motion_scale: 0.75
+  near_clip_dist: 1.0
+  far_fade_dist: 38.0
+  phase_g: 0.3
+  light_color: [0.92, 0.95, 1.0]
+
+fog:
+  # Fog appearance comes from the edited background; the paper renders no
+  # fog particles. These settings apply when a fog particle layer is used.
+  num_particles: 0
+  fall_speed: 0.0
+  fog_turbulence: 0.004
+  height_density_exp: 0.55
+  light_color: [0.95, 0.96, 1.0]

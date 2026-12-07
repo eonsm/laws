@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# Editors
+.vscode/
+.idea/
+
+# Data, checkpoints and outputs
+/data/
+/outputs/
+/metrics/
+/pretrained/
+/logs/
+*.bin
+*.pth
+*.ckpt
+*.png
+*.jpg
+*.mp4
+*.pdf
+!assets/*.png
+!assets/*.jpg
+!assets/laws-demo.mp4
+
+# Machine-local configuration
+*.sbatch
+env.sh
+configs/cluster.yaml

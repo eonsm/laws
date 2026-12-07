@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laws"
+version = "1.0.0"
+description = "LiDAR-anchored multimodal weather synthesis for driving scenes"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [
+    {name = "Yansen Ma"},
+    {name = "Bing Li"},
+    {name = "Xianjing Han"},
+    {name = "Xueyang Kang"},
+    {name = "Bohao Qu"},
+    {name = "Qing Guo"},
+    {name = "Wee Peng Tay"},
+]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.9",
+    "opencv-python>=4.6",
+    "scikit-image>=0.19",
+    "pyyaml>=6.0",
+    "torch>=1.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/eonsm/laws"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["laws*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
